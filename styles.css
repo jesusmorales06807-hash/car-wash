@@ -1,0 +1,49 @@
+nav{
+    background-color: rgb(45, 12, 190);
+    width: 100%;/*ancho*/
+    height: 50px;/*alto*/
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+a{
+    color: rgb(252, 252, 255);
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header{
+   
+    width: 900px;
+    height: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.productos1{
+   border: 10px solid #2f10a0; 
+   border-radius: 30px;
+    width: 20%;
+    text-align: center;
+    background-color: #73e8ff;
+
+
+}
+.productos1 img{
+    width: 100px;
+    height: 100px;
+    border-radius: 30px;
+}
+.menu{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(0, 0, 0);
+}
+button{
+    background-color: blue;
+    color: antiquewhite;
+    border-radius: 30px;
+    font-size: larger;   
+}
+.carousel{
+    margin-top: 50px;
+}
